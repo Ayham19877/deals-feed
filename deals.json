@@ -1,6 +1,54 @@
 {
  "deals": [
   {
+   "id": "df-B077R2WHSC",
+   "store": "dealforager",
+   "title": "The Greatest Showman",
+   "price": "3.69",
+   "old_price": "19.49",
+   "image": "https://images-na.ssl-images-amazon.com/images/I/51oOcQN+5lL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B077R2WHSC?tag=dealforager-20&linkCode=osi&th=1&psc=1",
+   "category": "under5",
+   "badge": "",
+   "date": "12/2, 7:52 AM",
+   "rating": 222796.0,
+   "savings": 81.0,
+   "price_diff": 15.8,
+   "ts": 1796219564
+  },
+  {
+   "id": "df-B0H39LY1WX",
+   "store": "dealforager",
+   "title": "Brightown 9FT Smart Prelit Christmas Tree, Real Touch PE,3024 Branch Tips",
+   "price": "138.85",
+   "old_price": "299.99",
+   "image": "https://images-na.ssl-images-amazon.com/images/I/51wkNK5u9BL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0H39LY1WX?tag=dealforager-20&linkCode=osi&th=1&psc=1",
+   "category": "home",
+   "badge": "",
+   "date": "12/2, 7:51 AM",
+   "rating": 402202.0,
+   "savings": 53.0,
+   "price_diff": 161.14,
+   "ts": 1796219470
+  },
+  {
+   "id": "df-B0D9VS3P5W",
+   "store": "dealforager",
+   "title": "CROSSIO 55.11'' Modern Black LED Pendant Light, 10-Light Kitchen Island Chandelier with Glass Globe Shades, Adjustable Linear Light Fixture for Dining Room and Living Room (Grey, L55.11'')",
+   "price": "177.87",
+   "old_price": "399.99",
+   "image": "https://images-na.ssl-images-amazon.com/images/I/41R4UGApoTL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0D9VS3P5W?tag=dealforager-20&linkCode=osi&th=1&psc=1",
+   "category": "home",
+   "badge": "",
+   "date": "12/2, 7:50 AM",
+   "rating": 436906.0,
+   "savings": 55.0,
+   "price_diff": 222.12,
+   "ts": 1796219422
+  },
+  {
    "id": "df-B0HGS3JXFV",
    "store": "dealforager",
    "title": "Pink Christmas Cards for Women, Lovely Christmas Cards for Best Friends Bestie Sister, Vintage Xmas Holidays Card-Wishing You Surrounded by Those Who Mean The Most to You, Printed Inside Message, Envelope Included",
@@ -26561,22 +26609,6 @@
    "ts": 1796219049
   },
   {
-   "id": "df-B0C5B6PXJ7",
-   "store": "dealforager",
-   "title": "Seasonic Focus V3 GX-750-750W - 80+ Gold - ATX 3.0 & PCIe 5.0 Ready - Full-Modular - Low Noise - 10 Year Warranty - Nvidia RTX 30/40 Super & AMD GPU Compatible (Ref. SSR-750FX3)",
-   "price": "77.05",
-   "old_price": "286.65",
-   "image": "https://images-na.ssl-images-amazon.com/images/I/41RBS3qW9tL._SL500_.jpg",
-   "link": "https://www.amazon.com/dp/B0C5B6PXJ7?tag=dealforager-20&linkCode=osi&th=1&psc=1",
-   "category": "electronics",
-   "badge": "",
-   "date": "12/2, 7:44 AM",
-   "rating": 423651.0,
-   "savings": 73.0,
-   "price_diff": 209.6,
-   "ts": 1796219043
-  },
-  {
    "id": "df-B01GW902DM",
    "store": "dealforager",
    "title": "The Elder Scrolls V: Skyrim Special Edition - Xbox One",
@@ -27695,22 +27727,6 @@
    "savings": 43.0,
    "price_diff": 70.0,
    "ts": 1796218106
-  },
-  {
-   "id": "df-B0GTLKPGFP",
-   "store": "dealforager",
-   "title": "2 Gallon Battery Powered Garden Sprayer, Electric Sprayer, Weed Yard Lawn Sprayers with 5 Mist Nozzles & Retractable Wand & Adjustable Strap for Lawn, Garden, Yard",
-   "price": "16.42",
-   "old_price": "49.99",
-   "image": "https://images-na.ssl-images-amazon.com/images/I/411LGh258rL._SL500_.jpg",
-   "link": "https://www.amazon.com/dp/B0GTLKPGFP?tag=dealforager-20&linkCode=osi&th=1&psc=1",
-   "category": "home",
-   "badge": "",
-   "date": "12/2, 7:27 AM",
-   "rating": 402620.0,
-   "savings": 67.0,
-   "price_diff": 33.57,
-   "ts": 1796218033
   },
   {
    "id": "df-B0H219FS7X",
@@ -30129,22 +30145,6 @@
    "ts": 1796216412
   },
   {
-   "id": "df-B077R2WHSC",
-   "store": "dealforager",
-   "title": "The Greatest Showman",
-   "price": "3.69",
-   "old_price": "19.49",
-   "image": "https://images-na.ssl-images-amazon.com/images/I/51oOcQN+5lL._SL500_.jpg",
-   "link": "https://www.amazon.com/dp/B077R2WHSC?tag=dealforager-20&linkCode=osi&th=1&psc=1",
-   "category": "under5",
-   "badge": "",
-   "date": "12/2, 6:57 AM",
-   "rating": 222796.0,
-   "savings": 81.0,
-   "price_diff": 15.8,
-   "ts": 1796216279
-  },
-  {
    "id": "df-B0G6DPV9FM",
    "store": "dealforager",
    "title": "Tujoe 2 Set Solar Ceiling Fan Kit 16.5'', 15w Monocrystalline Solar Panel USB Ceiling Fan with Remote Control, Timer, Quiet Operation for Outside, Patio, Tent, Chicken Coop, Greenhouse, Shed, Camping",
@@ -30815,6 +30815,22 @@
    "savings": 57.0,
    "price_diff": 737.04,
    "ts": 1796215194
+  },
+  {
+   "id": "df-B09Q7GKXVW",
+   "store": "dealforager",
+   "title": "Christopher Radko Hand-Crafted European Glass Christmas Decorative Ornament, Magical Metallic Garland, 3 Feet Long",
+   "price": "369.89",
+   "old_price": "700.00",
+   "image": "https://images-na.ssl-images-amazon.com/images/I/21HxCu2v6QL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B09Q7GKXVW?tag=dealforager-20&linkCode=osi&th=1&psc=1",
+   "category": "home",
+   "badge": "",
+   "date": "12/2, 6:39 AM",
+   "rating": 399956.0,
+   "savings": 47.0,
+   "price_diff": 330.11,
+   "ts": 1796215187
   },
   {
    "id": "df-B0GZ3BWTCG",
@@ -31983,23 +31999,7 @@
    "savings": 44.0,
    "price_diff": 3.56,
    "ts": 1796207131
-  },
-  {
-   "id": "df-B0F18P142S",
-   "store": "dealforager",
-   "title": "12888 Quartz Wall Clock Movement Mechanism DIY Repair Tool Parts Kit",
-   "price": "4.51",
-   "old_price": "8.97",
-   "image": "https://images-na.ssl-images-amazon.com/images/I/31+bXYa8IhL.jpg",
-   "link": "https://www.amazon.com/dp/B0F18P142S?tag=dealforager-20&linkCode=osi&th=1&psc=1",
-   "category": "under5",
-   "badge": "",
-   "date": "12/2, 4:25 AM",
-   "rating": 303205.0,
-   "savings": 49.0,
-   "price_diff": 4.46,
-   "ts": 1796207130
   }
  ],
- "updated": "2026-12-02T13:50:27Z"
+ "updated": "2026-12-02T13:53:07Z"
 }
