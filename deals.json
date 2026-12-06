@@ -1,6 +1,22 @@
 {
  "deals": [
   {
+   "id": "df-B071VC6NTK",
+   "store": "dealforager",
+   "title": "JBL AWC82 All-Weather Compact Loudspeaker - Black",
+   "price": "256.95",
+   "old_price": "531.00",
+   "image": "https://images-na.ssl-images-amazon.com/images/I/51UIeRyg0ML._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B071VC6NTK?tag=dealforager-20&linkCode=osi&th=1&psc=1",
+   "category": "electronics",
+   "badge": "",
+   "date": "12/6, 8:37 AM",
+   "rating": 404532.0,
+   "savings": 51.0,
+   "price_diff": 274.05,
+   "ts": 1796567831
+  },
+  {
    "id": "wm-1010276517",
    "title": "Mingdaln 1.85''HD Men Womens Smart watch, with Bluetooth Answer/Make Calls/120+Sports Modes/10 Days Standby",
    "price": "19.98",
@@ -31983,23 +31999,7 @@
    "savings": 68.0,
    "price_diff": 25.73,
    "ts": 1796557578
-  },
-  {
-   "id": "df-B0F47W1BMG",
-   "store": "dealforager",
-   "title": "Commercial Ice Maker Machine 130Lbs/24H, Stainless Steel Undercounter & Freestanding Ice Maker with 24Lbs Storage, 2-Way Water Supply - for Bars, Restaurants, Home, Silver",
-   "price": "326.41",
-   "old_price": "697.10",
-   "image": "https://images-na.ssl-images-amazon.com/images/I/416dA++jbZL.jpg",
-   "link": "https://www.amazon.com/dp/B0F47W1BMG?tag=dealforager-20&linkCode=osi&th=1&psc=1",
-   "category": "home",
-   "badge": "",
-   "date": "12/6, 5:41 AM",
-   "rating": 404953.0,
-   "savings": 53.0,
-   "price_diff": 370.69,
-   "ts": 1796557276
   }
  ],
- "updated": "2026-12-06T14:36:55Z"
+ "updated": "2026-12-06T14:38:11Z"
 }
