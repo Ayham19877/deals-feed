@@ -1,6 +1,22 @@
 {
  "deals": [
   {
+   "id": "df-B0781VN7W5",
+   "store": "dealforager",
+   "title": "NETGEAR Cable Modem DOCSIS 3.1 (CM1000) Gigabit Modem, Compatible with All Major Cable Providers Including Xfinity, Spectrum, Cox, for Cable Plans Up to 1 Gbps",
+   "price": "45.00",
+   "old_price": "195.99",
+   "image": "https://images-na.ssl-images-amazon.com/images/I/41EpONNXg8L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0781VN7W5?tag=dealforager-20&linkCode=osi&th=1&psc=1",
+   "category": "electronics",
+   "badge": "",
+   "date": "12/22, 1:53 AM",
+   "rating": 437434.0,
+   "savings": 77.0,
+   "price_diff": 150.99,
+   "ts": 1797926014
+  },
+  {
    "id": "df-B0GTYTX125",
    "store": "dealforager",
    "title": "Calafu Polyester Flat Shoe Laces, Stay Tied Durable Shoelaces for Sneakers | 2 pairs, 5/16in wide; Double-layer weave, anti-fray, stretch-proof; No-slip knots; Sports, hiking, work, casual; Unisex.",
@@ -31983,23 +31999,7 @@
    "savings": 76.0,
    "price_diff": 91.33,
    "ts": 1797914972
-  },
-  {
-   "id": "df-B003VKLA78",
-   "store": "dealforager",
-   "title": "iCarly 2: iJoin the Click!",
-   "price": "2.95",
-   "old_price": "39.69",
-   "image": "https://images-na.ssl-images-amazon.com/images/I/61PxZ-+geYL._SL500_.jpg",
-   "link": "https://www.amazon.com/dp/B003VKLA78?tag=dealforager-20&linkCode=osi&th=1&psc=1",
-   "category": "under5",
-   "badge": "",
-   "date": "12/21, 10:49 PM",
-   "rating": 307795.0,
-   "savings": 92.0,
-   "price_diff": 36.74,
-   "ts": 1797914941
   }
  ],
- "updated": "2026-12-22T07:53:29Z"
+ "updated": "2026-12-22T07:53:48Z"
 }
