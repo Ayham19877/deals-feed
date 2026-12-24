@@ -1,6 +1,38 @@
 {
  "deals": [
   {
+   "id": "df-B0073WRHDG",
+   "store": "dealforager",
+   "title": "Kenney 7/16\" Multi-Use Adjustable Petite Cafe Magnetic Rod, 16-28\", White",
+   "price": "2.44",
+   "old_price": "12.99",
+   "image": "https://images-na.ssl-images-amazon.com/images/I/11Nv-tyrr5L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0073WRHDG?tag=dealforager-20&linkCode=osi&th=1&psc=1",
+   "category": "under5",
+   "badge": "",
+   "date": "12/24, 1:52 PM",
+   "rating": 278506.0,
+   "savings": 81.0,
+   "price_diff": 10.55,
+   "ts": 1798141970
+  },
+  {
+   "id": "df-B0D2NPRTJ3",
+   "store": "dealforager",
+   "title": "Lingkai 56\" Brass Gold 8-Light Globe Linear Chandelier for Living Room | Mid Century Modern Chandelier Pendant Light, Warm Brass Finish, 8-Light Globe Chandelier for Kitchen Island Dining Table",
+   "price": "92.84",
+   "old_price": "265.99",
+   "image": "https://images-na.ssl-images-amazon.com/images/I/41RhjbJ+BKL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0D2NPRTJ3?tag=dealforager-20&linkCode=osi&th=1&psc=1",
+   "category": "home",
+   "badge": "",
+   "date": "12/24, 1:52 PM",
+   "rating": 443527.0,
+   "savings": 65.0,
+   "price_diff": 173.15,
+   "ts": 1798141951
+  },
+  {
    "id": "df-B0FSZWLKX6",
    "store": "dealforager",
    "title": "WDS WONDROUS Flameless Heart Candles Set of 2, Red LED Valentine's Day Candles - Battery Operated Love & XOXO Heart Shaped Candle for Home Decor, Wedding, Gift for Her",
@@ -30305,22 +30337,6 @@
    "ts": 1798138377
   },
   {
-   "id": "df-B0073WRHDG",
-   "store": "dealforager",
-   "title": "Kenney 7/16\" Multi-Use Adjustable Petite Cafe Magnetic Rod, 16-28\", White",
-   "price": "2.44",
-   "old_price": "12.99",
-   "image": "https://images-na.ssl-images-amazon.com/images/I/11Nv-tyrr5L._SL500_.jpg",
-   "link": "https://www.amazon.com/dp/B0073WRHDG?tag=dealforager-20&linkCode=osi&th=1&psc=1",
-   "category": "under5",
-   "badge": "",
-   "date": "12/24, 12:52 PM",
-   "rating": 278506.0,
-   "savings": 81.0,
-   "price_diff": 10.55,
-   "ts": 1798138366
-  },
-  {
    "id": "df-B07KM8C4PQ",
    "store": "dealforager",
    "title": "Synology NAS Rackstation (Diskless) (RS1619xs+), 4-bay; 8GB DDR4",
@@ -31409,22 +31425,6 @@
    "ts": 1798137188
   },
   {
-   "id": "df-B0D2NPRTJ3",
-   "store": "dealforager",
-   "title": "Lingkai 56\" Brass Gold 8-Light Globe Linear Chandelier for Living Room | Mid Century Modern Chandelier Pendant Light, Warm Brass Finish, 8-Light Globe Chandelier for Kitchen Island Dining Table",
-   "price": "92.84",
-   "old_price": "265.99",
-   "image": "https://images-na.ssl-images-amazon.com/images/I/41RhjbJ+BKL._SL500_.jpg",
-   "link": "https://www.amazon.com/dp/B0D2NPRTJ3?tag=dealforager-20&linkCode=osi&th=1&psc=1",
-   "category": "home",
-   "badge": "",
-   "date": "12/24, 12:32 PM",
-   "rating": 443527.0,
-   "savings": 65.0,
-   "price_diff": 173.15,
-   "ts": 1798137157
-  },
-  {
    "id": "df-B0FFGTQJCT",
    "store": "dealforager",
    "title": "Garvee Inflatable Floating Dock Air Dock Platform Floating Island Raft with Rope Ladder Non-Slip Surface Swimming Water Platform for Pool Beach Ocean (Green, 8 x 6 ft)",
@@ -32001,5 +32001,5 @@
    "ts": 1798135952
   }
  ],
- "updated": "2026-12-24T19:52:35Z"
+ "updated": "2026-12-24T19:53:10Z"
 }
