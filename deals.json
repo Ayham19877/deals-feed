@@ -30961,22 +30961,6 @@
    "ts": 1798846868
   },
   {
-   "id": "df-B0DRPLLZZG",
-   "store": "dealforager",
-   "title": "Meridian Furniture 641Black-Sec7A Shaggy Collection Modern | Contemporary 7-Piece Modular Sectional with Soft Black Furry Textured Corduroy Performance Fabric, 171\" W x 70\" D x 30\" H, Black",
-   "price": "3393.86",
-   "old_price": "8212.50",
-   "image": "https://images-na.ssl-images-amazon.com/images/I/210HI0cI72L._SL500_.jpg",
-   "link": "https://www.amazon.com/dp/B0DRPLLZZG?tag=dealforager-20&linkCode=osi&th=1&psc=1",
-   "category": "home",
-   "badge": "",
-   "date": "1/1, 5:38 PM",
-   "rating": 413844.0,
-   "savings": 58.0,
-   "price_diff": 4818.64,
-   "ts": 1798846722
-  },
-  {
    "id": "df-B0CTK2433S",
    "store": "dealforager",
    "title": "SuydanBox Magnetic for iPhone 14 Pro Case Silicone Chalk Pink | Fit for MagSafe, Screen Protector, Full Camera Protection,Premium Silicone Shockproof Protective Phone Case for iPhone 14 Pro",
@@ -31167,22 +31151,6 @@
    "savings": 82.0,
    "price_diff": 2664.34,
    "ts": 1798845697
-  },
-  {
-   "id": "df-B0FW3NN3GF",
-   "store": "dealforager",
-   "title": "kakapola 10 Pack Brushed Gold Cabinet Handles, 7.5 Inch (192mm) Hole Center, Zinc Alloy Cabinet Pulls for Kitchen Cabinets Closet Bathroom Drawer Dresser Cupboard Furniture Hardware",
-   "price": "27.92",
-   "old_price": "59.99",
-   "image": "https://images-na.ssl-images-amazon.com/images/I/31-NVrhos4L._SL500_.jpg",
-   "link": "https://www.amazon.com/dp/B0FW3NN3GF?tag=dealforager-20&linkCode=osi&th=1&psc=1",
-   "category": "home",
-   "badge": "",
-   "date": "1/1, 5:20 PM",
-   "rating": 400182.0,
-   "savings": 53.0,
-   "price_diff": 32.07,
-   "ts": 1798845625
   },
   {
    "id": "df-B0HJCC2QGS",
@@ -31999,7 +31967,39 @@
    "savings": 64.0,
    "price_diff": 8.41,
    "ts": 1798840133
+  },
+  {
+   "id": "df-B083ZF7ZVN",
+   "store": "dealforager",
+   "title": "Kichler Avery 3-Light Farmhouse Vanity Light, Natural Brass",
+   "price": "66.44",
+   "old_price": "152.97",
+   "image": "https://images-na.ssl-images-amazon.com/images/I/41LpxopC8LL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B083ZF7ZVN?tag=dealforager-20&linkCode=osi&th=1&psc=1",
+   "category": "home",
+   "badge": "",
+   "date": "1/1, 3:48 PM",
+   "rating": 423071.0,
+   "savings": 56.0,
+   "price_diff": 86.53,
+   "ts": 1798840101
+  },
+  {
+   "id": "df-B0FDGDLGL7",
+   "store": "dealforager",
+   "title": "EAGLE PEAK 6.6x6.6 Easy Setup Pop Up Greenhouse, Hexagon, Clear/White | Walk-in Greenhouses for Outdoors & Indoors, Green House for Winter Protection, Roll-Up Door & Mesh Windows, One Person Setup",
+   "price": "93.34",
+   "old_price": "184.99",
+   "image": "https://images-na.ssl-images-amazon.com/images/I/41uOeth2JbL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FDGDLGL7?tag=dealforager-20&linkCode=osi&th=1&psc=1",
+   "category": "home",
+   "badge": "",
+   "date": "1/1, 3:44 PM",
+   "rating": 401782.0,
+   "savings": 49.0,
+   "price_diff": 91.65,
+   "ts": 1798839842
   }
  ],
- "updated": "2027-01-02T01:07:45Z"
+ "updated": "2027-01-02T01:08:06Z"
 }
